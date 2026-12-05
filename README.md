@@ -19,22 +19,19 @@ This agent automates the initial triage process:
 
 ## 📸 Demo & Outputs
 
-![Single Alert Triage]
 <details>
 <summary><b>Single Alert Triage</b> — <i>Example of the agent auto-closing a low-risk alert</i></summary>
 <br>
-<img width="666" height="167" alt="single_triage" src="https://github.com/user-attachments/assets/c2c0e01d-6528-4423-9ed6-b2fff4c1fd78" />
+<img width="666" alt="single_triage" src="./single_triage.png" />
 </details>
 
 *Example of the agent auto-closing a low-risk alert.*
 
-![Batch Processing Summary]
 <details>
 <summary><b>Batch Processing Summary</b> — <i>Example of the agent processing a SIEM alert queue and separating critical threats from noise</i></summary>
 <br>
-<img width="642" height="236" alt="batch_summary" src="https://github.com/user-attachments/assets/2c44bbfe-7975-4116-9b6b-fef9da0fd9b1" />
+<img width="642" alt="batch_summary" src="./batch_summary.png" />
 </details>
-
 *Example of the agent processing a SIEM alert queue and separating critical threats from noise.*
 
 ## 🚀 How to Run
