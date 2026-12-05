@@ -17,23 +17,6 @@ This agent automates the initial triage process:
 - **Batch Processing:** Capable of ingesting and processing queues of alerts from a simulated SIEM.
 - **Structured Reporting:** Outputs standardized JSON reports for easy integration with ticketing systems (e.g., Jira, ServiceNow).
 
-## 📸 Demo & Outputs
-
-<details>
-<summary><b>Single Alert Triage</b> — <i>Example of the agent auto-closing a low-risk alert</i></summary>
-<br>
-<img width="666" alt="single_triage" src="./single_triage.png" />
-</details>
-
-*Example of the agent auto-closing a low-risk alert.*
-
-<details>
-<summary><b>Batch Processing Summary</b> — <i>Example of the agent processing a SIEM alert queue and separating critical threats from noise</i></summary>
-<br>
-<img width="642" alt="batch_summary" src="./batch_summary.png" />
-</details>
-*Example of the agent processing a SIEM alert queue and separating critical threats from noise.*
-
 ## 🚀 How to Run
 1. Open the notebook in [Google Colab](https://colab.research.google.com/drive/17cGBO-bfiR_lKV1QujwpThyra2_VAXeu?usp=sharing).
 2. Run the cells sequentially.
